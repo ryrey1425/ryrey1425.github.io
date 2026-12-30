@@ -109,7 +109,7 @@ p { margin: 0; }
 .lang h3 { font-size: clamp(24px, 2.8vw, 34px); }
 .meter { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 6px; }
 .meter i { height: 6px; border-radius: 2px; background: rgba(143,224,176,.2); transform-origin: 0 50%; transition: transform .7s var(--ease); }
-.m4 i, .m3 i:nth-child(-n+3), .m2 i:nth-child(-n+2) { background: var(--jade-300); }
+.m4 i, .m3 i:nth-child(-n+3), .m2 i:nth-child(-n+2), .m1 i:nth-child(1) { background: var(--jade-300); }
 .js .lang.reveal:not(.in) .meter i { transform: scaleX(0); }
 .meter i:nth-child(2) { transition-delay: .12s; } .meter i:nth-child(3) { transition-delay: .24s; } .meter i:nth-child(4) { transition-delay: .36s; }
 
@@ -660,10 +660,10 @@ size();requestAnimationFrame(frame);
 
       <div class="sub reveal"><h3>Four languages</h3><p>One of them is spoken with the hands</p></div>
       <div class="langs" data-stagger>
-        <div class="lang reveal"><p class="tag">Conversational</p><h3>Sign language</h3><div class="meter m2"><i></i><i></i><i></i><i></i></div></div>
         <div class="lang reveal"><p class="tag">Native</p><h3>Indonesian</h3><div class="meter m4"><i></i><i></i><i></i><i></i></div></div>
+        <div class="lang reveal"><p class="tag">Fluent</p><h3>English</h3><div class="meter m4"><i></i><i></i><i></i><i></i></div></div>
         <div class="lang reveal"><p class="tag">Conversational</p><h3>Tagalog</h3><div class="meter m2"><i></i><i></i><i></i><i></i></div></div>
-        <div class="lang reveal"><p class="tag">Proficient</p><h3>English</h3><div class="meter m3"><i></i><i></i><i></i><i></i></div></div>
+        <div class="lang reveal"><p class="tag">Basic</p><h3>Sign language</h3><div class="meter m1"><i></i><i></i><i></i><i></i></div></div>
       </div>
     </div>
   </section>
